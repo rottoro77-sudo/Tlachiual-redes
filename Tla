@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tlachiual</title>
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f0e1; /* beige */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+  }
+  h1 {
+    color: #2e7d32; /* verde natural */
+    margin-bottom: 50px;
+  }
+  .btn {
+    background-color: #2e7d32; /* verde */
+    color: white;
+    padding: 15px 30px;
+    margin: 10px;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: transform 0.2s;
+  }
+  .btn:hover {
+    transform: scale(1.05);
+  }
+</style>
+</head>
+<body>
+<h1>Tlachiual</h1>
+<a class="btn" href="https://www.instagram.com/_tlachiual_" target="_blank">Ver Instagram</a>
+<a class="btn" href="https://www.facebook.com/share/16Hkku5R15/" target="_blank">Ver Facebook</a>
+</body>
+</html>
